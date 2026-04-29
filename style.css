@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #0f0f1a;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding-top: 40px;
+
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3),
+    0 0 20px rgba(150, 150, 255, 0.2);
+
+  transition: all 0.4s ease;
+}
+
+.container {
+  width: 500px;
+  text-align: center;
+
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#story {
+  margin: 30px 0;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+.fade {
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+}
+
+button {
+  margin: 10px;
+  padding: 15px 16px;
+  border: none;
+  background: #ffffff;
+  color: rgb(0, 0, 0);
+  font-size: 19px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #acacac;
+}
+
+.falling {
+  position: fixed;
+  top: -50px;
+  font-size: 24px;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+#startScreen {
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+#playerName {
+  padding: 16px;
+  margin-right: 10px;
+}
+
+#startBtn {
+  margin: 10px;
+  padding: 15px 16px;
+  border: none;
+  background: #4f4f4f;
+  color: rgb(0, 0, 0);
+  font-size: 19px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#playerName {
+  padding: 16px;
+
+  margin-right: 10px;
+  background: #4f4f4f;
+}

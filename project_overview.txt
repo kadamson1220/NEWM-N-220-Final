@@ -1,0 +1,22 @@
+Project concept
+- A mystery choose your own adventure storyline. there are multiple different paths and endings to the story. With each choice, the background color and emojis will change to "set the scene".  
+
+Why this theme was chosen
+- I really liked the storyline mystery secret puzzle stuff we did in class and our most recent homework assignment, so I wanted to do something similar. 
+
+The interactive features included
+- field to enter name
+- new button text and background color and emojis for each choice
+- events like button clicks and hover
+- fetch JSON storyline for the different effects and choices in the story
+- JSON file holds multiple different features for each step in the story
+
+The async operation used
+async function loadStory() {
+  const res = await fetch("story.json");
+  storyData = await res.json();
+  showNode(currentNode);
+}
+
+Brief notes for the grader
+- no extra notes

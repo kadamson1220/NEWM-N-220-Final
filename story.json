@@ -1,0 +1,148 @@
+{
+  "start": {
+    "text": "{name} wakes up in a silent room.",
+    "scene": { "color": "#0f0f1a", "emoji": "✨" },
+    "choices": [
+      { "text": "Open the door", "next": "door" },
+      { "text": "Look through the window", "next": "window" }
+    ]
+  },
+
+  "door": {
+    "text": "The door creaks open into darkness. {name} hears footsteps behind them.",
+    "scene": { "color": "#1a1a2e", "emoji": "🌑" },
+    "choices": [
+      { "text": "Run forward", "next": "hallway" },
+      { "text": "Turn around", "next": "turn" }
+    ]
+  },
+
+  "hallway": {
+    "text": "A long hallway stretches endlessly. Flickering lights hum above.",
+    "scene": { "color": "#16213e", "emoji": "💡" },
+    "choices": [
+      { "text": "Follow the lights", "next": "lights" },
+      { "text": "Walk into the darkness", "next": "darkness" }
+    ]
+  },
+
+  "lights": {
+    "text": "The lights grow brighter until they blind {name}. {name} hears a voice whisper their name.",
+    "scene": { "color": "#f5af19", "emoji": "✨" },
+    "choices": [
+      { "text": "Answer the voice", "next": "voice" },
+      { "text": "Cover eyes", "next": "blind" }
+    ]
+  },
+
+  "voice": {
+    "text": "The voice tells {name} this world is not real. It offers {name} a way out.",
+    "scene": { "color": "#3a1c71", "emoji": "🌀" },
+    "choices": [
+      { "text": "Accept the offer", "next": "escape" },
+      { "text": "Refuse", "next": "trap" }
+    ]
+  },
+
+  "blind": {
+    "text": "{name} falls to their knees. When {name} opens their eyes again, they are back where they started.",
+    "scene": { "color": "#000000", "emoji": "⁉" },
+    "choices": [
+      { "text": "Try again", "next": "start" }
+    ]
+  },
+
+  "darkness": {
+    "text": "The darkness swallows {name}. Shapes begin to move around them.",
+    "scene": { "color": "#000000", "emoji": "👁️" },
+    "choices": [
+      { "text": "Run", "next": "run" },
+      { "text": "Stay still", "next": "still" }
+    ]
+  },
+
+  "still": {
+    "text": "The shapes pass through {name}. They are no longer there.",
+    "scene": { "color": "#111111", "emoji": "🌫️" },
+    "choices": [
+      { "text": "Restart", "next": "start" }
+    ]
+  },
+
+  "window": {
+    "text": "Outside, the world looks distorted — like a reflection in broken glass.",
+    "scene": { "color": "#2b5876", "emoji": "🌌" },
+    "choices": [
+      { "text": "Climb out", "next": "outside" },
+      { "text": "Step back", "next": "start" }
+    ]
+  },
+
+  "outside": {
+    "text": "{name} steps outside and the ground shifts beneath them. The sky pulses.",
+    "scene": { "color": "#4b6cb7", "emoji": "🌍" },
+    "choices": [
+      { "text": "Walk forward", "next": "field" },
+      { "text": "Look up", "next": "sky" }
+    ]
+  },
+
+  "field": {
+    "text": "A vast empty field stretches forever. {name} feel like they're being watched.",
+    "scene": { "color": "#79ab1f", "emoji": "🌿" },
+    "choices": [
+      { "text": "Run", "next": "run" },
+      { "text": "Call out", "next": "echo" }
+    ]
+  },
+
+  "echo": {
+    "text": " {name} voice echoes... but it comes back distorted, like it's not theirs.",
+    "scene": { "color": "#8360c3", "emoji": "🔊" },
+    "choices": [
+      { "text": "Follow the echo", "next": "voice" },
+      { "text": "Stay silent", "next": "still" }
+    ]
+  },
+
+  "sky": {
+    "text": "The sky cracks open like glass. Light pours through.",
+    "scene": { "color": "#ff9966", "emoji": "☀️" },
+    "choices": [
+      { "text": "Reach toward the light", "next": "escape" },
+      { "text": "Look away", "next": "trap" }
+    ]
+  },
+
+  "run": {
+    "text": "{name} runs blindly and falls into light. Everything disappears.",
+    "scene": { "color": "#f5af19", "emoji": "✨" },
+    "choices": [
+      { "text": "Restart", "next": "start" }
+    ]
+  },
+
+  "turn": {
+    "text": "There is nothing behind {name}. The room is gone.",
+    "scene": { "color": "#000000", "emoji": "👁️" },
+    "choices": [
+      { "text": "Restart", "next": "start" }
+    ]
+  },
+
+  "escape": {
+    "text": "{name} escapes... or do they? The world fades into static.",
+    "scene": { "color": "#3a1c71", "emoji": "⚡" },
+    "choices": [
+      { "text": "Restart", "next": "start" }
+    ]
+  },
+
+  "trap": {
+    "text": "{name} realizes too late — this place was never meant to let them go.",
+    "scene": { "color": "#1a0000", "emoji": "⛓️" },
+    "choices": [
+      { "text": "Restart", "next": "start" }
+    ]
+  }
+}
